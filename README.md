@@ -6,9 +6,9 @@ A curated list of awesome Python code formatters
 
 Formatters that take care of all your code.
 
-* [ruff](https://github.com/astral-sh/ruff) ⭐ 51,489 | 🐛 2,333 | 🌐 Rust | 📅 2026-11-29: fast Rust-powered linter and code formatter, for Python. The formatter is 100% compatible with Black.
-* [black](https://github.com/python/black) ⭐ 42,227 | 🐛 285 | 🌐 Python | 📅 2026-11-27: uncompromising Python code formatter.
-* [yapf](https://github.com/google/yapf) ⭐ 13,989 | 🐛 441 | 🌐 Python | 📅 2026-11-20: yet another Python code formatter from Google.
+* [ruff](https://github.com/astral-sh/ruff) ⭐ 51,598 | 🐛 2,338 | 🌐 Rust | 📅 2026-11-30: fast Rust-powered linter and code formatter, for Python. The formatter is 100% compatible with Black.
+* [black](https://github.com/python/black) ⭐ 42,234 | 🐛 292 | 🌐 Python | 📅 2026-11-27: uncompromising Python code formatter.
+* [yapf](https://github.com/google/yapf) ⭐ 13,988 | 🐛 441 | 🌐 Python | 📅 2026-11-20: yet another Python code formatter from Google.
 * [autopep8](https://github.com/hhatto/autopep8) ⭐ 4,655 | 🐛 145 | 🌐 Python | 📅 2026-07-20: format Python code to conform to the PEP 8 style guide.
 
 ## UNIX-way formatters
@@ -17,7 +17,7 @@ Formatters that do only one job and do it well.
 
 * [pyment](https://github.com/dadadel/pyment) ⭐ 954 | 🐛 42 | 🌐 Python | 📅 2024-06-18: formats and generates docstrings.
 * [flynt](https://github.com/ikamensh/flynt) ⭐ 732 | 🐛 7 | 🌐 Rust | 📅 2026-07-19: converts old string literal formatting to f-strings.
-* [docformatter](https://github.com/PyCQA/docformatter) ⭐ 601 | 🐛 29 | 🌐 Python | 📅 2026-11-17: formats docstrings to follow PEP 257.
+* [docformatter](https://github.com/PyCQA/docformatter) ⭐ 601 | 🐛 26 | 🌐 Python | 📅 2026-11-29: formats docstrings to follow PEP 257.
 * [ssort](https://github.com/bwhmather/ssort) ⭐ 401 | 🐛 21 | 🌐 Python | 📅 2026-10-27: sorts and groups classes, functions, and methods.
 * [add-trailing-comma](https://github.com/asottile/add-trailing-comma) ⭐ 373 | 🐛 0 | 🌐 Python | 📅 2026-11-04: adds trailing commas to calls and literals.
 * [eradicate](https://github.com/myint/eradicate) ⭐ 217 | 🐛 8 | 🌐 Python | 📅 2026-07-21: removes commented-out code from Python files.
@@ -38,22 +38,22 @@ Formatters that do only one job and do it well.
 
 Formatters for import statements.
 
-* [isort](https://github.com/timothycrosley/isort) ⭐ 6,968 | 🐛 109 | 🌐 Python | 📅 2026-11-25: sorts imports.
-* [autoflake](https://github.com/myint/autoflake) ⭐ 954 | 🐛 57 | 🌐 Python | 📅 2026-11-04: removes unused imports and unused variables as reported by pyflakes.
+* [isort](https://github.com/timothycrosley/isort) ⭐ 6,968 | 🐛 113 | 🌐 Python | 📅 2026-11-25: sorts imports.
+* [autoflake](https://github.com/myint/autoflake) ⭐ 954 | 🐛 58 | 🌐 Python | 📅 2026-11-04: removes unused imports and unused variables as reported by pyflakes.
 * [reorder-python-imports](https://github.com/asottile/reorder_python_imports) ⭐ 780 | 🐛 0 | 🌐 Python | 📅 2026-11-04: reorders imports.
 * [pycln](https://github.com/hadialqattan/pycln) ⭐ 314 | 🐛 13 | 🌐 Python | 📅 2026-11-02: removes unused imports.
 * [unimport](https://github.com/hakancelik96/unimport) ⭐ 247 | 🐛 0 | 🌐 Python | 📅 2026-10-02: removes unused imports.
 * [usort](https://github.com/facebookexperimental/usort) ⭐ 206 | 🐛 29 | 🌐 Python | 📅 2026-03-01: Safe, minimal import sorting for Python projects.
-* [removestar](https://github.com/asmeurer/removestar) ⭐ 181 | 🐛 14 | 🌐 Python | 📅 2026-10-31: replaces `import *` in Python files with explicit imports.
+* [removestar](https://github.com/asmeurer/removestar) ⭐ 182 | 🐛 14 | 🌐 Python | 📅 2026-10-31: replaces `import *` in Python files with explicit imports.
 * [pyall](https://github.com/hakancelik96/pyall) ⭐ 24 | 🐛 1 | 🌐 Python | 📅 2026-10-02: keeps the `__all__` list always up to date.
 
 ## Upgrading tools
 
 Tools to upgrade to newer versions of Python or a framework.
 
-* [pyupgrade](https://github.com/asottile/pyupgrade) ⭐ 4,121 | 🐛 20 | 🌐 Python | 📅 2026-11-04: upgrades syntax for newer versions of the language.
+* [pyupgrade](https://github.com/asottile/pyupgrade) ⭐ 4,122 | 🐛 20 | 🌐 Python | 📅 2026-11-04: upgrades syntax for newer versions of the language.
 * [django-upgrade](https://github.com/adamchainz/django-upgrade) ⭐ 1,256 | 🐛 12 | 🌐 Python | 📅 2026-11-25: upgrades Django projects.
-* [django-codemod](https://github.com/browniebroke/django-codemod) ⭐ 190 | 🐛 7 | 🌐 Python | 📅 2026-11-27: upgrades Django projects to newer version of the framework by automatically fixing deprecations.
+* [django-codemod](https://github.com/browniebroke/django-codemod) ⭐ 190 | 🐛 8 | 🌐 Python | 📅 2026-11-30: upgrades Django projects to newer version of the framework by automatically fixing deprecations.
 * [com2ann](https://github.com/ilevkivskyi/com2ann) ⭐ 158 | 🐛 10 | 🌐 Python | 📅 2025-06-02: translates type comments to type annotations.
 * [auto-walrus](https://github.com/MarcoGorelli/auto-walrus) ⭐ 132 | 🐛 4 | 🌐 Python | 📅 2026-11-23: automatically use the walrus operator where possible.
 * [2to3](https://docs.python.org/2/library/2to3.html): translates Python 2 to 3.
@@ -77,10 +77,10 @@ Wrappers for existing code formatters to make them more accessible.
 
 If you need to write your own formatter, these are libraries for you.
 
-* [semgrep](https://github.com/returntocorp/semgrep) ⭐ 18,050 | 🐛 1,015 | 🌐 C | 📅 2026-11-27: like grep but for code. Supports [--autofix](https://semgrep.dev/docs/writing-rules/rule-syntax/#fix) flag for simple replacement of matched code.
-* [comby](https://github.com/comby-tools/comby) ⭐ 2,692 | 🐛 84 | 🌐 OCaml | 📅 2026-11-06: Comby is a tool for searching and changing code structure
-* [rope](https://github.com/python-rope/rope) ⭐ 2,247 | 🐛 188 | 🌐 Python | 📅 2026-11-28: refactoring library.
-* [libcst](https://github.com/Instagram/LibCST) ⭐ 1,975 | 🐛 192 | 🌐 Python | 📅 2026-08-11: parses Python code as a CST tree that keeps all formatting details (comments, whitespaces, parentheses, etc).
+* [semgrep](https://github.com/returntocorp/semgrep) ⭐ 18,072 | 🐛 1,017 | 🌐 C | 📅 2026-11-30: like grep but for code. Supports [--autofix](https://semgrep.dev/docs/writing-rules/rule-syntax/#fix) flag for simple replacement of matched code.
+* [comby](https://github.com/comby-tools/comby) ⭐ 2,694 | 🐛 84 | 🌐 OCaml | 📅 2026-11-06: Comby is a tool for searching and changing code structure
+* [rope](https://github.com/python-rope/rope) ⭐ 2,248 | 🐛 190 | 🌐 Python | 📅 2026-11-30: refactoring library.
+* [libcst](https://github.com/Instagram/LibCST) ⭐ 1,976 | 🐛 194 | 🌐 Python | 📅 2026-08-11: parses Python code as a CST tree that keeps all formatting details (comments, whitespaces, parentheses, etc).
 * [bowler](https://github.com/facebookincubator/Bowler) ⚠️ Archived: safe code refactoring for modern Python.
 * [refactor](https://github.com/isidentical/refactor) ⭐ 460 | 🐛 22 | 🌐 Python | 📅 2023-12-30: AST-based fragmental source code refactoring toolkit.
 * [importlab](https://github.com/google/importlab) ⚠️ Archived: A library that automatically infers dependencies for Python files. Importlab's main use case is to work with static analysis tools that process one file at a time, ensuring that a file's dependencies are analysed before it is.
@@ -92,9 +92,9 @@ If you need to write your own formatter, these are libraries for you.
 
 This list doesn't contain tools that generate code, type annotations, comments etc. The difference is that code formatters transform your code from one form into another (which should be safe if the tool is stable) while code generators bring something totally new. If you're looking for code generators, check out the following links:
 
-* [awesome-python-typing](https://github.com/typeddjango/awesome-python-typing#helper-tools-to-add-annotations-to-existing-code) ⭐ 1,993 | 🐛 7 | 📅 2026-11-27: tools to generate type annotations.
+* [awesome-python-typing](https://github.com/typeddjango/awesome-python-typing#helper-tools-to-add-annotations-to-existing-code) ⭐ 1,994 | 🐛 7 | 📅 2026-11-27: tools to generate type annotations.
 * [awesome-python-testing](https://github.com/cleder/awesome-python-testing#tools) ⭐ 322 | 🐛 8 | 📅 2026-11-25: tools to generate tests.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
